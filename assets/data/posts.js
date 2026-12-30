@@ -47,8 +47,8 @@ window.MWAM_POSTS = [
     category: '발표·수상',
     date: '2026-11-20',
     title: '2026 한국정신간호학회 동계학술대회 포스터 발표 및 **우수포스터상** 수상',
-    thumb: 'assets/images/posts/2026-11-20-kpmhn-posters-thumb.jpg',
-    images: ['assets/images/posts/2026-11-20-kpmhn-posters-award.jpg'],
+    thumb: 'assets/images/posts/2026-11-20-kpmhn-posters-thumb-v2.jpg',
+    images: ['assets/images/posts/2026-11-20-kpmhn-posters-award-v2.jpg'],
     body:
       '<p>연구소 구성원들이 한국정신간호학회 2026 동계학술대회 「새로운 정신건강복지정책과 다학제 협력의 미래」에서 포스터 3편을 발표했습니다. 이 가운데 임대륜 선생님과 정재원 교수의 연구가 <strong>우수포스터상</strong>을 받았습니다.</p>' +
       '<ul>' +
