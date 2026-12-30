@@ -30,8 +30,8 @@ window.MWAM_POSTS = [
     category: '프로그램',
     date: '2026-11-24',
     title: '고립·은둔 청년의 일상회복을 위한 움직임 명상 프로그램 「몸으로 쉬어가는 오후 세시」',
-    thumb: 'assets/images/posts/2026-11-24-youth-mm-thumb.jpg',
-    images: ['assets/images/posts/2026-11-24-youth-mm-poster.jpg'],
+    thumb: 'assets/images/posts/2026-11-24-youth-mm-thumb-v2.jpg',
+    images: ['assets/images/posts/2026-11-24-youth-mm-01.jpg', 'assets/images/posts/2026-11-24-youth-mm-02.jpg', 'assets/images/posts/2026-11-24-youth-mm-03.jpg', 'assets/images/posts/2026-11-24-youth-mm-04.jpg', 'assets/images/posts/2026-11-24-youth-mm-05.jpg', 'assets/images/posts/2026-11-24-youth-mm-06.jpg', 'assets/images/posts/2026-11-24-youth-mm-07.jpg', 'assets/images/posts/2026-11-24-youth-mm-08.jpg', 'assets/images/posts/2026-11-24-youth-mm-09.jpg', 'assets/images/posts/2026-11-24-youth-mm-10.jpg', 'assets/images/posts/2026-11-24-youth-mm-poster.jpg'],
     body:
       '<p>뫔건강연구소가 전북특별자치도 청년미래센터와 함께 고립·은둔 청년의 일상회복을 위한 움직임 명상 프로그램을 8회기 운영했습니다. 고립·은둔 경험 당사자와 연구자가 함께 설계한 프로그램으로, 청년들이 몸의 감각을 천천히 알아차리고 가볍게 움직이며 서로 곁에 머무는 시간을 가졌습니다.</p>' +
       '<ul>' +
