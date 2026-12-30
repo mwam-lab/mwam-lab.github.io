@@ -10,7 +10,8 @@ window.MWAM_PEOPLE = [
       ['전공', '정신간호학'],
       ['직위', '교수'],
       ['전화', '063-270-3126'],
-      ['이메일', 'woni@jbnu.ac.kr']
+      ['이메일', 'woni@jbnu.ac.kr'],
+      ['ORCID', '0000-0001-9466-3240']
     ],
     sections: [
       { title: '관심 연구 분야', text: '조현병, 정신간호, 간호교육, 질적연구방법, 당사자 활동', text_en: 'Schizophrenia, Psychiatric Mental Health Nursing, Nursing Education, Qualitative Research Methods, Service User Involvement' },
@@ -35,6 +36,11 @@ window.MWAM_PEOPLE = [
         '2022-2023 전북특별자치도 정신간호사회 학술이사'
       ]},
       { title: '연구업적', open: false, items: [
+        "Ahn, S., Joung, J., & Shin, S. (2026). Lived Experiences of Electroconvulsive Therapy Among Patients and Family Members in South Korea: A Hermeneutic Phenomenological Study. Issues in Mental Health Nursing, 1-10.",
+        "Son, Y. M., Chang, H. E., Jeong, S. H., & Joung, J. (2026). Analysis of Factors Related to Quality of Nursing Work Life and Turnover Intention among Nurses in the Shift Work System Improvement Project. Health & Nursing, 38(2), 47-57.",
+        "Bae, E. J., & Joung, J. (2026). Bullying Victimization and Cyber Delinquency among Adolescents with Immigrant Backgrounds: A Cross-Sectional Path Analysis. BMC Public Health, 26(1), 3079.",
+        "Kim, T., Kim, J., & Joung, J. (2026). A Scoping Review of Research on Socially Isolated and Withdrawn Youth in Korea. Crisis and Emergency Management: Theory and Praxis, 22(1), 245-257.",
+        "Shin, S., Ahn, S., & Joung, J. (2026). Health-Related Caregiving Experiences of Young Adult Carers in South Korea: Implications for Nursing Policy and Education. Crisis and Emergency Management: Theory and Praxis, 22(1), 101-113.",
         "Joung, J. (2026). Repositioning Lived Experience in Knowledge Production in Psychiatric Mental Health Nursing. Journal of Korean Academy of psychiatric and Mental Health Nursing, 35(1), 6-8.",
         "Seo, J.-H., Ji Young, Kim, H. K., & Joung, J. (2026). Effects of a Nurse-Led Behavioral Activation Program on Negative Symptoms, Depression, and Resilience in Patients with Schizophrenia in South Korea: A Quasi-Experimental Study. Issues in Mental Health Nursing, 47(1), 93-102.",
         "Joung, J., & Kim, S. (2025). Narrative Inquiry into Young Adults with Schizophrenia: A Journey of Variations in Hope. Journal of Korean Association for Qualitative Research, 10(3), 179-188.",
@@ -81,5 +87,5 @@ window.MWAM_PEOPLE = [
     ]
   },
   { group: '연구원', name: '서교일', role: 'Kyoil Seo', photo: '' },
-  { group: '연구원', name: '김준혁', role: 'Junhyeok Kim', photo: 'assets/images/people/kim-junhyeok.jpg' }
+  { group: '연구원', name: '김준혁', role: 'Junhyeok Kim', photo: 'assets/images/people/kim-junhyeok.jpg', info: [['ORCID', '0009-0003-2569-5355']] }
 ];

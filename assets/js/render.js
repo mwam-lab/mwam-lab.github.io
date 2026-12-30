@@ -159,7 +159,12 @@ var Mwam = (function () {
     var el = $(id);
     if (kind === '연구과제' || kind === '프로그램') {  // 논문 목록과 같은 모양
       if (!list.length) { el.innerHTML = '<p class="empty">' + (kind === '프로그램' ? '준비 중입니다.' : 'Coming soon.') + '</p>'; return; }
-      el.innerHTML = list.slice().sort(function (a, b) { return (b.year || 0) - (a.year || 0); }).map(function (p) {
+      // 프로그램은 시작일이 최근인 것이 맨 위 (lines 마지막 줄의 첫 날짜 YYYY.MM.DD)
+      function start(p) { var m = String((p.lines || []).slice(-1)[0] || '').match(/(\d{4})\.(\d{2})\.(\d{2})/); return m ? m[1] + m[2] + m[3] : String(p.year || 0) + '0000'; }
+      var sorted = kind === '프로그램'
+        ? list.slice().sort(function (a, b) { return start(b) < start(a) ? -1 : start(b) > start(a) ? 1 : 0; })
+        : list.slice().sort(function (a, b) { return (b.year || 0) - (a.year || 0); });
+      el.innerHTML = sorted.map(function (p) {
         var tag = p.post ? 'a' : 'div';
         return '<' + tag + ' class="pub' + (p.post ? ' plink' : '') + '"' + (p.post ? ' href="post.html?id=' + encodeURIComponent(p.post) + '"' : '') + '><span class="year">' + esc(p.year) + '</span><div>' +
           '<div class="title">' + esc(p.title) + '</div>' +
@@ -195,7 +200,7 @@ var Mwam = (function () {
     var small = group !== '연구책임자';
     el.innerHTML = list.map(function (p) {
       var photo = p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + ' 사진">' : '';
-      var info = (p.info || []).map(function (kv) { return '<dt>' + esc(kv[0]) + '</dt><dd>' + esc(kv[1]) + '</dd>'; }).join('');
+      var info = (p.info || []).map(function (kv) { var v = kv[0] === 'ORCID' ? '<a href="https://orcid.org/' + esc(kv[1]) + '" target="_blank" rel="noopener">' + esc(kv[1]) + '</a>' : esc(kv[1]); return '<dt>' + esc(kv[0]) + '</dt><dd>' + v + '</dd>'; }).join('');
       var hist = (p.history || []).map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('');
       var secs = (p.sections || []).map(function (sec) {
         var inner = sec.text ? '<p>' + esc(sec.text) + '</p>' + (sec.text_en ? '<p class="en">' + esc(sec.text_en) + '</p>' : '')
