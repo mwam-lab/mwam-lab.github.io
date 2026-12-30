@@ -9,6 +9,58 @@
    status: '모집 중' 또는 '마감' (번호 자리에 표시, 없으면 '') */
 window.MWAM_POSTS = [
   {
+    id: '2026-11-24-jst-grant',
+    category: '연구',
+    date: '2026-11-24',
+    title: 'JST공유대학 공동연구 지원사업 선정: 전북형 회복대학(Recovery College) 모델 개발',
+    images: [],
+    body:
+      '<p>정재원 교수가 연구책임자로 신청한 「당사자 공동생산(Co-production) 기반 전북형 회복대학(Recovery College) 모델 개발·실증 및 디지털 확산 체계 구축」이 2026년 JST공유대학 공동연구 지원사업 기초·지역문제형 과제로 선정되었습니다. 정신건강 당사자가 교육의 기획과 운영에 함께 참여하는 회복대학 모델을 국내 최초로 개발하고, 전주권 시범운영과 도내 확대 적용을 거쳐 지속 가능한 지역사회 운영과 디지털 확산 체계를 만들어 갑니다.</p>' +
+      '<ul>' +
+        '<li>사업: 2026년 JST공유대학 공동연구 지원사업 (기초·지역문제형)</li>' +
+        '<li>과제명: 당사자 공동생산(Co-production) 기반 전북형 회복대학(Recovery College) 모델 개발·실증 및 디지털 확산 체계 구축</li>' +
+        '<li>영문 과제명: Development and Validation of a Co-produced Jeonbuk Recovery College Model and Establishment of a Digital Dissemination System</li>' +
+        '<li>연구기간: 2026년 12월 1일 - 2030년 2월 28일</li>' +
+        '<li>연구책임자: 정재원 교수</li>' +
+        '<li>공동연구: 전주대학교, 캐나다 CAMH(국제협력), 전주시 정신건강복지센터, 정신재활시설 아름다운세상</li>' +
+      '</ul>'
+  },
+  {
+    id: '2026-11-24-youth-mm',
+    category: '프로그램',
+    date: '2026-11-24',
+    title: '고립·은둔 청년의 일상회복을 위한 움직임 명상 프로그램 「몸으로 쉬어가는 오후 세시」',
+    thumb: 'assets/images/posts/2026-11-24-youth-mm-thumb.jpg',
+    images: ['assets/images/posts/2026-11-24-youth-mm-poster.jpg'],
+    body:
+      '<p>뫔건강연구소가 전북특별자치도 청년미래센터와 함께 고립·은둔 청년의 일상회복을 위한 움직임 명상 프로그램을 8회기 운영했습니다. 고립·은둔 경험 당사자와 연구자가 함께 설계한 프로그램으로, 청년들이 몸의 감각을 천천히 알아차리고 가볍게 움직이며 서로 곁에 머무는 시간을 가졌습니다.</p>' +
+      '<ul>' +
+        '<li>기간: 2026년 11월 24일 - 12월 17일 (8회기)</li>' +
+        '<li>장소: 전북대학교 심천학당</li>' +
+        '<li>대상: 고립·은둔 청년</li>' +
+        '<li>협력: 전북특별자치도 청년미래센터</li>' +
+        '<li>진행: 김준혁 연구원</li>' +
+      '</ul>'
+  },
+  {
+    id: '2026-11-20-kpmhn-posters',
+    category: '발표·수상',
+    date: '2026-11-20',
+    title: '2026 한국정신간호학회 동계학술대회 포스터 발표 및 **우수포스터상** 수상',
+    thumb: 'assets/images/posts/2026-11-20-kpmhn-posters-thumb.jpg',
+    images: ['assets/images/posts/2026-11-20-kpmhn-posters-award.jpg'],
+    body:
+      '<p>연구소 구성원들이 한국정신간호학회 2026 동계학술대회 「새로운 정신건강복지정책과 다학제 협력의 미래」에서 포스터 3편을 발표했습니다. 이 가운데 임대륜 선생님과 정재원 교수의 연구가 <strong>우수포스터상</strong>을 받았습니다.</p>' +
+      '<ul>' +
+        '<li>일시: 2026년 11월 20일(금)</li>' +
+        '<li>장소: 전북대학교 간호대학</li>' +
+        '<li>주최: 한국정신간호학회</li>' +
+        '<li>발표 1 (우수포스터상): Toward Becoming a Co-Educator: A Service User\'s Autoethnography in Mental Health Nursing Education (임대륜, 정재원)</li>' +
+        '<li>발표 2: Meditative Movement Interventions for Young Adults with Schizophrenia Spectrum Disorders: A Scoping Review (김준혁, 정재원)</li>' +
+        '<li>발표 3: 정신건강돌봄을 위한 공동생산 기반 전문직 간 교육 프로그램 개발 및 평가: 혼합연구 (김서현, 전숙영, 김지영, 김준혁, 정재원)</li>' +
+      '</ul>'
+  },
+  {
     id: '2026-11-20-kpmhn-winter',
     category: '강연',
     date: '2026-11-20',

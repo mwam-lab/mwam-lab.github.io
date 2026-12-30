@@ -8,6 +8,14 @@
 window.MWAM_PROJECTS = [
   {
     kind: '프로그램',
+    status: '완료',
+    year: 2026,
+    title: '고립·은둔 청년의 일상회복을 위한 움직임 명상 프로그램',
+    lines: ['전북대학교 심천학당 · 고립·은둔 청년', '2026.11.24 - 2026.12.17'],
+    post: '2026-11-24-youth-mm'
+  },
+  {
+    kind: '프로그램',
     status: '진행',
     year: 2026,
     title: '액티브 시니어를 위한 움직임 명상',
@@ -44,6 +52,13 @@ window.MWAM_PROJECTS = [
     title: '아름다운세상을 위한 몸의 탐험: 정신건강 소마틱스 프로그램',
     lines: ['인산의료재단 정신재활시설 아름다운세상 · 정신재활시설 이용자', '2025.05.15 - 2025.08.31'],
     post: '2025-05-15-beautiful-world'
+  },
+  {
+    kind: '연구과제',
+    status: '진행',
+    year: 2026,
+    title: 'Development and Validation of a Co-produced Jeonbuk Recovery College Model and Establishment of a Digital Dissemination System',
+    lines: ['JST Shared University · Joint Research Support Program · Principal Investigator (Jaewon Joung)', 'Dec 2026 - Feb 2030']
   },
   {
     kind: '연구과제',
